@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jayden's portfolio — cybersecurity student and aspiring cloud engineer focused on technology, community, and opportunity.">
+  <meta name="theme-color" content="#0b1730">
+  <title>Jayden Q Portfolio | Cybersecurity & Cloud</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#0b1730;--navy2:#11264a;--blue:#68b9ff;--ink:#17243a;--muted:#64748b;--paper:#f5f8fc;--line:#e4eaf2}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",Arial,sans-serif;line-height:1.7}
+    a{color:inherit}
+    .wrap{width:min(1080px,90%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(11,23,48,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.1)}
+    nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{font:700 1.2rem "Space Grotesk",sans-serif;color:white;text-decoration:none;letter-spacing:.02em}
+    .brand span{color:var(--blue)}
+    .nav-links{display:flex;gap:25px;flex-wrap:wrap}
+    .nav-links a{font-size:.9rem;color:#d5e0f0;text-decoration:none;transition:color .2s}
+    .nav-links a:hover{color:var(--blue)}
+    .hero{background:radial-gradient(ellipse at 85% 20%,#1c4779 0,transparent 36%),linear-gradient(125deg,var(--navy),var(--navy2));color:white;overflow:hidden}
+    .hero-inner{min-height:470px;display:grid;grid-template-columns:1.35fr .65fr;align-items:center;gap:50px;padding:82px 0}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:#a8d8ff;font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+    .eyebrow:before{content:"";width:25px;height:2px;background:var(--blue)}
+    h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.2}
+    h1{font-size:clamp(2.8rem,7vw,5rem);letter-spacing:-.055em;margin:18px 0 14px}
+    h1 span{color:var(--blue)}
+    .hero h2{font:500 1.25rem "DM Sans",sans-serif;color:#d5e5f8;margin:0 0 18px}
+    .hero-copy{max-width:620px;color:#b9c9df;font-size:1.04rem}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:8px;text-decoration:none;font-weight:700;font-size:.92rem;transition:transform .2s,background .2s}
+    .btn:hover{transform:translateY(-2px)}
+    .btn-primary{background:var(--blue);color:#07172b}
+    .btn-ghost{border:1px solid #66809f;color:white}
+    .hero-art{display:flex;justify-content:center;align-items:center}
+    .orbit{width:330px;height:330px;border:0;border-radius:0;display:grid;place-items:center;position:relative;box-shadow:none}
+    .orbit:before,.orbit:after{display:none}
+    .portrait{width:270px;height:270px;display:block;object-fit:cover;object-position:center;border-radius:50%;border:4px solid rgba(255,255,255,.92);box-shadow:0 10px 35px rgba(0,0,0,.28);position:relative;z-index:1}
+    .orbit-tag{position:absolute;background:#17345b;border:1px solid #31577e;color:#b9dcff;border-radius:999px;padding:7px 12px;font-size:.72rem;font-weight:700}
+    .tag-one{top:22px;right:-25px}.tag-two{bottom:24px;left:-28px}
+    main{padding:52px 0 75px}
+    .section{margin:0 0 28px;background:white;border:1px solid var(--line);border-radius:16px;padding:34px 38px;box-shadow:0 8px 28px rgba(23,36,58,.035)}
+    .section-kicker{font-size:.73rem;text-transform:uppercase;letter-spacing:.15em;color:#287bb8;font-weight:700;margin:0 0 8px}
+    .section h2{font-size:1.75rem;letter-spacing:-.035em;margin:0 0 18px}
+    .section p{color:var(--muted);margin:0 0 12px;max-width:820px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .tile{padding:20px;border:1px solid var(--line);border-radius:12px;background:#fbfdff}
+    .tile-icon{width:38px;height:38px;border-radius:10px;background:#e8f4ff;color:#176ba5;display:grid;place-items:center;font-weight:700;font-size:1.1rem;margin-bottom:14px}
+    .tile h3{font-size:1.05rem;margin:0 0 8px}
+    .tile p{font-size:.92rem;margin:0}
+    .school{display:flex;justify-content:space-between;gap:20px;align-items:flex-start}
+    .school h3{font-size:1.15rem;margin:0 0 5px}
+    .meta{color:#287bb8;font-size:.9rem;font-weight:700}
+    .pill-row{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}
+    .pill{background:#edf5fc;color:#315d83;border-radius:999px;padding:6px 11px;font-size:.8rem;font-weight:600}
+    .project-note{padding:18px 20px;background:#f4f8fc;border-left:3px solid var(--blue);border-radius:0 10px 10px 0;color:var(--muted)}
+    .contact{background:linear-gradient(120deg,#eaf5ff,#f7fbff);border-color:#d7e9f8}
+    .contact p{max-width:650px}
+    footer{background:var(--navy);color:#9fb2ca;padding:24px 0;font-size:.85rem}
+    footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:760px){.hero-inner{grid-template-columns:1fr;gap:38px;padding:65px 0}.hero-art{justify-content:flex-start}.orbit{width:280px;height:280px}.portrait{width:220px;height:220px}.grid{grid-template-columns:1fr}.school{display:block}.section{padding:27px 24px}}
+    @media(max-width:560px){nav{align-items:flex-start;flex-direction:column;padding:15px 0}.nav-links{gap:12px 18px}.nav-links a{font-size:.83rem}.hero-inner{padding:52px 0}.hero h2{font-size:1.08rem}.section h2{font-size:1.5rem}}
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap">
+      <a class="brand" href="#home">Jayden Q Portfolio</a>
+      <div class="nav-links">
+        <a href="#about">About</a><a href="#education">Education</a><a href="#interests">Interests</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+  <section class="hero" id="home">
+    <div class="wrap hero-inner">
+      <div>
+        <div class="eyebrow">Student • Builder • Future Engineer</div>
+        <h1>Hi, I'm <span>Jayden.</span></h1>
+        <h2>Cybersecurity Student | Aspiring Cloud Engineer</h2>
+        <p class="hero-copy">I’m interested in building secure technology and using what I learn to create more opportunities for the next generation.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#about">Get to know me</a>
+          <a class="btn btn-ghost" href="https://github.com/jaydenqueenbritt-commits" target="_blank" rel="noopener noreferrer">View GitHub ↗</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Jayden profile photo">
+        <div class="orbit"><img class="portrait" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABcQERQRDhcUEhQaGBcbIjklIh8f
+IkYyNSk5UkhXVVFIUE5bZoNvW2F8Yk5QcptzfIeLkpSSWG2grJ+OqoOPko3/
+2wBDARgaGiIeIkMlJUONXlBejY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2N
+jY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY3/wAARCAEOALQDASIAAhEBAxEB
+/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAECAwQFBv/EADAQAAIBAwMDAwMDBAMB
+AAAAAAABAgMRIQQxQQUSURMiYTJxgZGhwRRC4fEGIzOx/8QAGAEBAQEBAQAA
+AAAAAAAAAAAAAAECAwT/xAAeEQEBAQEAAwEBAQEAAAAAAAAAAQIRAyExQRIi
+Uf/aAAwDAQACEQMRAD8A64wAyoAAAAAYAAAUMAAAAAATAYgAQxAAAACAAAAA
+AAAABgAEAAAADEMAGIZQDEMAAAAQhiABDEACGIAAAAAAAAAABgAEAAAADEFw
+GMrnVhCPdKSilyzFqer6ehNR7u6MuY5sUb1Vpt2U4323JnkKut9WMrw7ZSn3
+dy3sdSfU6tOhS1UZd1KT7Z0+V8oDsKT9VwthK9yV1e1zi6LqSq1u+pL3TTsl
+wUanqsv66FSj3KCajNNYA9CIa2uIAEAAAhiAAAAAAAAAYAAABAAAABl1Wtp6
+dSu7O18lmpnKFO0XaUsI8n1CpUlqH6knK2zfJRdr9ZOqlFyw/c0Z61anOjCE
+Y2kst+TPKbkknwRYRLufnYTnJx7Lvtve3yIOSicZSjlOxbSq9soKWYqV2vJn
+uNMD10Os6OUb+pbGzK5dZTnanCLjbdyyeVTsSjVkvlkV7XTamnqaSqU2mn+x
+bc8jpup19NBxo9sb74udil1h1KlNei+yX1TvsB1gMdbX06M490oqnzK+fwjW
+mmk1swGAAAAAAADAAABEAAABx+t1nSnTknJtXwuDztWrKrJucm2dr/kLrRlB
+OovTltFKxwmWIQABQAAAFwuMVgGPgQbgNM6Gh1ii3TrQ9SDWMZTOcSpzcJpr
+dO4HstNRpRpKcaajKaV75ZoOPp+tU46WLqpyqt2UILJ1KU5TpqUoODfDIqwY
+gAYAADAAABABAgAT2A8p1jUuvrZq94xdonPubOpaWWm1MlKSd3fHFzJCLnNJ
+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
+mk7bgJLAAf/Z
+" alt="Portrait of Jayden"><span class="orbit-tag tag-one">CLOUD</span><span class="orbit-tag tag-two">SECURITY</span></div>
+      </div>
+    </div>
+  </section>
+  <main class="wrap">
+    <section class="section" id="about"><span id="education"></span>
+      <div class="section-kicker">A little about me</div>
+      <h2>Technical Statement</h2>
+      <p> My interest in cybersecurity comes from my curiosity about technology and how computer systems work, as well as the importance of keeping those systems secure. As I have continued studying computer science, I have become increasingly interested in cloud technologies and plan to pursue a career in Cloud Engineering.</p>
+      <p>I’m currently a Computer Science student at Norfolk State University with a concentration in Cybersecurity. Through my Cloud Engineering Internship in Summer 2026 at Dynamic vSolutions, I’ve gained hands-on experience with VMware, Nutanix, and enterprise cloud infrastructure. I’m also preparing for my upcoming 2027 internship with GCI Tech (General Dynamics), where I look forward to expanding my knowledge of DevSecOps. Learning how security is integrated throughout the development and deployment process is further strengthening my technical foundation and bringing me closer to my goal of becoming a cloud engineer.</p>
+      <p>On campus, I serve as Chairperson of the Cybersecurity Club and participate in the National Society of Black Engineers and F.L.A.M.E. program. As I become established in my cloud computing career, I plan to use my experience to provide STEM opportunities for underprivileged students.</p>
+    </section>
+    <section class="section" id="interests">
+      <div class="section-kicker">What drives me</div>
+      <h2>Career & community interests</h2>
+      <div class="grid">
+        <article class="tile"><div class="tile-icon">01</div><h3>Cloud Engineering</h3><p>Learning to build, support, and improve reliable cloud-based systems.</p></article>
+        <article class="tile"><div class="tile-icon">02</div><h3>Cybersecurity</h3><p>Understanding how to protect systems, information, and the people who rely on them.</p></article>
+        <article class="tile"><div class="tile-icon">03</div><h3>Mentorship & access</h3><p>Helping middle- and high-school students discover pathways into technology and STEM.</p></article>
+      </div>
+    </section>
+    <section class="section" id="projects">
+      <div class="section-kicker">Learning by doing</div>
+      <h2>Projects</h2>
+      <div class="project-note">I’m continuing to build my technical experience. I’ll share projects here as I complete and publish them.</div>
+    </section>
+    <section class="section contact" id="contact">
+      <div class="section-kicker">Let's connect</div>
+      <h2>Good things happen when we share knowledge.</h2>
+      <p>I’m always interested in connecting with students, mentors, and professionals in cybersecurity and cloud technology.</p>
+      <div class="actions"><a class="btn btn-primary" href="https://github.com/jaydenqueenbritt-commits" target="_blank" rel="noopener noreferrer">Find me on GitHub ↗</a><a class="btn btn-ghost" href="https://www.linkedin.com/in/jayden-queen-britt-5280082b1" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a></div>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>© 2026 Jayden</span><span>Built with purpose · Prince George’s County, Maryland</span></div></footer>
+</body>
+</html>
